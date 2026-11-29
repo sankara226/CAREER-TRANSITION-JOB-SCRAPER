@@ -4660,3 +4660,19 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-11-28T00:57:41,"ai, data scientist, data science",regression,1,100.0,1
 2026-11-28T00:57:41,"ai, data scientist, data science",spark,1,100.0,1
 2026-11-28T00:57:41,"ai, data scientist, data science",sql,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",a/b testing,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",causal inference,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",ci/cd,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",feature engineering,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",looker,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",machine learning,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",mlops,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",numpy,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",pandas,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",python,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",regression,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",scikit-learn,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",snowflake,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",sql,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",tableau,1,100.0,1
+2026-11-29T05:07:40,"ai, data scientist, data science",xgboost,1,100.0,1

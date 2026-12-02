@@ -4772,3 +4772,23 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-12-01T13:47:54,"ai, data scientist, data science",scikit-learn,1,33.3,3
 2026-12-01T13:47:54,"ai, data scientist, data science",snowflake,1,33.3,3
 2026-12-01T13:47:54,"ai, data scientist, data science",sql,1,33.3,3
+2026-12-02T14:47:54,"ai, data scientist, data science",leadership,3,75.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",python,3,75.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",causal inference,2,50.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",snowflake,2,50.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",sql,2,50.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",llm,2,50.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",machine learning,2,50.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",dbt,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",statistics,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",deep learning,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",project management,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",pytorch,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",communication,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",a/b testing,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",ci/cd,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",feature engineering,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",looker,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",mlops,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",numpy,1,25.0,4
+2026-12-02T14:47:54,"ai, data scientist, data science",pandas,1,25.0,4

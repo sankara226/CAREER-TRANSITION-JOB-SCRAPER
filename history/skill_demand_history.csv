@@ -4806,3 +4806,18 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-12-03T19:14:19,"ai, data scientist, data science",project management,1,20.0,5
 2026-12-03T19:14:19,"ai, data scientist, data science",pytorch,1,20.0,5
 2026-12-03T19:14:19,"ai, data scientist, data science",communication,1,20.0,5
+2026-12-04T12:33:33,"ai, data scientist, data science",leadership,2,50.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",aws,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",azure,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",collaboration,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",communication,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",docker,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",gcp,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",kubernetes,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",llm,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",causal inference,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",dbt,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",python,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",snowflake,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",sql,1,25.0,4
+2026-12-04T12:33:33,"ai, data scientist, data science",statistics,1,25.0,4

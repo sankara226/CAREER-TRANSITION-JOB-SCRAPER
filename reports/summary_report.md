@@ -2,62 +2,53 @@
 
 
 
-_Generated: 2026-12-03T19:14:21_
+_Generated: 2026-12-04T12:33:35_
 
-_Based on 389 accumulated run(s)_
+_Based on 390 accumulated run(s)_
 
 
 
 ## Top Skills Across All Postings
 
-| skill              |   count |   percent_of_postings |
-|:-------------------|--------:|----------------------:|
-| llm                |       3 |                    60 |
-| python             |       3 |                    60 |
-| leadership         |       3 |                    60 |
-| regression         |       1 |                    20 |
-| causal inference   |       1 |                    20 |
-| dbt                |       1 |                    20 |
-| snowflake          |       1 |                    20 |
-| sql                |       1 |                    20 |
-| statistics         |       1 |                    20 |
-| deep learning      |       1 |                    20 |
-| machine learning   |       1 |                    20 |
-| project management |       1 |                    20 |
-| pytorch            |       1 |                    20 |
-| communication      |       1 |                    20 |
+| skill            |   count |   percent_of_postings |
+|:-----------------|--------:|----------------------:|
+| leadership       |       2 |                    50 |
+| aws              |       1 |                    25 |
+| azure            |       1 |                    25 |
+| collaboration    |       1 |                    25 |
+| communication    |       1 |                    25 |
+| docker           |       1 |                    25 |
+| gcp              |       1 |                    25 |
+| kubernetes       |       1 |                    25 |
+| llm              |       1 |                    25 |
+| causal inference |       1 |                    25 |
+| dbt              |       1 |                    25 |
+| python           |       1 |                    25 |
+| snowflake        |       1 |                    25 |
+| sql              |       1 |                    25 |
+| statistics       |       1 |                    25 |
 
 
 
 ## Top Skills by Role
 
-### Principal AI Architect â OleOle
+### AI Marketer
 
-| skill              |   count |   percent_of_postings |
-|:-------------------|--------:|----------------------:|
-| deep learning      |       1 |                   100 |
-| leadership         |       1 |                   100 |
-| llm                |       1 |                   100 |
-| machine learning   |       1 |                   100 |
-| project management |       1 |                   100 |
-| python             |       1 |                   100 |
-| pytorch            |       1 |                   100 |
+_No data._
 
-### Principal AI translation architect 200 languages Rust
+### Senior AI Engineer - Grafana AI/ML | Germany | Remote
 
 | skill         |   count |   percent_of_postings |
 |:--------------|--------:|----------------------:|
+| aws           |       1 |                   100 |
+| azure         |       1 |                   100 |
+| collaboration |       1 |                   100 |
 | communication |       1 |                   100 |
+| docker        |       1 |                   100 |
+| gcp           |       1 |                   100 |
+| kubernetes    |       1 |                   100 |
 | leadership    |       1 |                   100 |
 | llm           |       1 |                   100 |
-
-### Senior Applied AI Specialist
-
-| skill      |   count |   percent_of_postings |
-|:-----------|--------:|----------------------:|
-| llm        |       1 |                   100 |
-| python     |       1 |                   100 |
-| regression |       1 |                   100 |
 
 ### Staff Data Scientist - Core Revenue Retention
 
@@ -79,42 +70,43 @@ _No data._
 
 ## Skill Gap Analysis
 
-| skill              |   count |   percent_of_postings | already_have   |
-|:-------------------|--------:|----------------------:|:---------------|
-| llm                |       3 |                    60 | False          |
-| python             |       3 |                    60 | False          |
-| leadership         |       3 |                    60 | False          |
-| regression         |       1 |                    20 | False          |
-| causal inference   |       1 |                    20 | False          |
-| dbt                |       1 |                    20 | False          |
-| snowflake          |       1 |                    20 | False          |
-| sql                |       1 |                    20 | False          |
-| statistics         |       1 |                    20 | False          |
-| deep learning      |       1 |                    20 | False          |
-| machine learning   |       1 |                    20 | False          |
-| project management |       1 |                    20 | False          |
-| pytorch            |       1 |                    20 | False          |
-| communication      |       1 |                    20 | False          |
+| skill            |   count |   percent_of_postings | already_have   |
+|:-----------------|--------:|----------------------:|:---------------|
+| leadership       |       2 |                    50 | False          |
+| aws              |       1 |                    25 | False          |
+| azure            |       1 |                    25 | False          |
+| collaboration    |       1 |                    25 | False          |
+| communication    |       1 |                    25 | False          |
+| docker           |       1 |                    25 | False          |
+| gcp              |       1 |                    25 | False          |
+| kubernetes       |       1 |                    25 | False          |
+| llm              |       1 |                    25 | False          |
+| causal inference |       1 |                    25 | False          |
+| dbt              |       1 |                    25 | False          |
+| python           |       1 |                    25 | False          |
+| snowflake        |       1 |                    25 | False          |
+| sql              |       1 |                    25 | False          |
+| statistics       |       1 |                    25 | False          |
 
 
 
 ## Suggested Learning Roadmap
 
-|   priority | skill            |   demand_percent | category              | suggested_resource                                                              |
-|-----------:|:-----------------|-----------------:|:----------------------|:--------------------------------------------------------------------------------|
-|          1 | llm              |               60 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
-|          2 | python           |               60 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
-|          3 | leadership       |               60 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          4 | regression       |               20 | statistics            | Applied statistics course + practice designing/analyzing real experiments.      |
-|          5 | causal inference |               20 | statistics            | Applied statistics course + practice designing/analyzing real experiments.      |
-|          6 | dbt              |               20 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
-|          7 | snowflake        |               20 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          8 | sql              |               20 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
-|          9 | statistics       |               20 | statistics            | Applied statistics course + practice designing/analyzing real experiments.      |
-|         10 | deep learning    |               20 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|   priority | skill            |   demand_percent | category         | suggested_resource                                                              |
+|-----------:|:-----------------|-----------------:|:-----------------|:--------------------------------------------------------------------------------|
+|          1 | leadership       |               50 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
+|          2 | aws              |               25 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          3 | azure            |               25 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          4 | collaboration    |               25 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
+|          5 | communication    |               25 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
+|          6 | docker           |               25 | data_engineering | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
+|          7 | gcp              |               25 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          8 | kubernetes       |               25 | data_engineering | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
+|          9 | llm              |               25 | ml_ai            | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|         10 | causal inference |               25 | statistics       | Applied statistics course + practice designing/analyzing real experiments.      |
 
 
 
 ## Historical Trend
 
-Skill demand over time (last 389 run(s)): `/home/runner/work/CAREER-TRANSITION-JOB-SCRAPER/CAREER-TRANSITION-JOB-SCRAPER/history/figures/skill_demand_trend.png`
+Skill demand over time (last 390 run(s)): `/home/runner/work/CAREER-TRANSITION-JOB-SCRAPER/CAREER-TRANSITION-JOB-SCRAPER/history/figures/skill_demand_trend.png`

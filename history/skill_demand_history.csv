@@ -4828,3 +4828,8 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-12-05T00:31:32,"ai, data scientist, data science",snowflake,1,33.3,3
 2026-12-05T00:31:32,"ai, data scientist, data science",sql,1,33.3,3
 2026-12-05T00:31:32,"ai, data scientist, data science",statistics,1,33.3,3
+2026-12-05T15:03:39,"ai, data scientist, data science",communication,1,50.0,2
+2026-12-05T15:03:39,"ai, data scientist, data science",etl,1,50.0,2
+2026-12-05T15:03:39,"ai, data scientist, data science",generative ai,1,50.0,2
+2026-12-05T15:03:39,"ai, data scientist, data science",python,1,50.0,2
+2026-12-05T15:03:39,"ai, data scientist, data science",sql,1,50.0,2

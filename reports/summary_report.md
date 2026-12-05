@@ -2,9 +2,9 @@
 
 
 
-_Generated: 2026-12-04T12:33:35_
+_Generated: 2026-12-05T00:31:33_
 
-_Based on 390 accumulated run(s)_
+_Based on 391 accumulated run(s)_
 
 
 
@@ -12,21 +12,13 @@ _Based on 390 accumulated run(s)_
 
 | skill            |   count |   percent_of_postings |
 |:-----------------|--------:|----------------------:|
-| leadership       |       2 |                    50 |
-| aws              |       1 |                    25 |
-| azure            |       1 |                    25 |
-| collaboration    |       1 |                    25 |
-| communication    |       1 |                    25 |
-| docker           |       1 |                    25 |
-| gcp              |       1 |                    25 |
-| kubernetes       |       1 |                    25 |
-| llm              |       1 |                    25 |
-| causal inference |       1 |                    25 |
-| dbt              |       1 |                    25 |
-| python           |       1 |                    25 |
-| snowflake        |       1 |                    25 |
-| sql              |       1 |                    25 |
-| statistics       |       1 |                    25 |
+| causal inference |       1 |                  33.3 |
+| dbt              |       1 |                  33.3 |
+| leadership       |       1 |                  33.3 |
+| python           |       1 |                  33.3 |
+| snowflake        |       1 |                  33.3 |
+| sql              |       1 |                  33.3 |
+| statistics       |       1 |                  33.3 |
 
 
 
@@ -35,20 +27,6 @@ _Based on 390 accumulated run(s)_
 ### AI Marketer
 
 _No data._
-
-### Senior AI Engineer - Grafana AI/ML | Germany | Remote
-
-| skill         |   count |   percent_of_postings |
-|:--------------|--------:|----------------------:|
-| aws           |       1 |                   100 |
-| azure         |       1 |                   100 |
-| collaboration |       1 |                   100 |
-| communication |       1 |                   100 |
-| docker        |       1 |                   100 |
-| gcp           |       1 |                   100 |
-| kubernetes    |       1 |                   100 |
-| leadership    |       1 |                   100 |
-| llm           |       1 |                   100 |
 
 ### Staff Data Scientist - Core Revenue Retention
 
@@ -72,41 +50,30 @@ _No data._
 
 | skill            |   count |   percent_of_postings | already_have   |
 |:-----------------|--------:|----------------------:|:---------------|
-| leadership       |       2 |                    50 | False          |
-| aws              |       1 |                    25 | False          |
-| azure            |       1 |                    25 | False          |
-| collaboration    |       1 |                    25 | False          |
-| communication    |       1 |                    25 | False          |
-| docker           |       1 |                    25 | False          |
-| gcp              |       1 |                    25 | False          |
-| kubernetes       |       1 |                    25 | False          |
-| llm              |       1 |                    25 | False          |
-| causal inference |       1 |                    25 | False          |
-| dbt              |       1 |                    25 | False          |
-| python           |       1 |                    25 | False          |
-| snowflake        |       1 |                    25 | False          |
-| sql              |       1 |                    25 | False          |
-| statistics       |       1 |                    25 | False          |
+| causal inference |       1 |                  33.3 | False          |
+| dbt              |       1 |                  33.3 | False          |
+| leadership       |       1 |                  33.3 | False          |
+| python           |       1 |                  33.3 | False          |
+| snowflake        |       1 |                  33.3 | False          |
+| sql              |       1 |                  33.3 | False          |
+| statistics       |       1 |                  33.3 | False          |
 
 
 
 ## Suggested Learning Roadmap
 
-|   priority | skill            |   demand_percent | category         | suggested_resource                                                              |
-|-----------:|:-----------------|-----------------:|:-----------------|:--------------------------------------------------------------------------------|
-|          1 | leadership       |               50 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          2 | aws              |               25 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          3 | azure            |               25 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          4 | collaboration    |               25 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          5 | communication    |               25 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          6 | docker           |               25 | data_engineering | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
-|          7 | gcp              |               25 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          8 | kubernetes       |               25 | data_engineering | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
-|          9 | llm              |               25 | ml_ai            | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
-|         10 | causal inference |               25 | statistics       | Applied statistics course + practice designing/analyzing real experiments.      |
+|   priority | skill            |   demand_percent | category              | suggested_resource                                                            |
+|-----------:|:-----------------|-----------------:|:----------------------|:------------------------------------------------------------------------------|
+|          1 | causal inference |             33.3 | statistics            | Applied statistics course + practice designing/analyzing real experiments.    |
+|          2 | dbt              |             33.3 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment. |
+|          3 | leadership       |             33.3 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.        |
+|          4 | python           |             33.3 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).  |
+|          5 | snowflake        |             33.3 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).     |
+|          6 | sql              |             33.3 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).  |
+|          7 | statistics       |             33.3 | statistics            | Applied statistics course + practice designing/analyzing real experiments.    |
 
 
 
 ## Historical Trend
 
-Skill demand over time (last 390 run(s)): `/home/runner/work/CAREER-TRANSITION-JOB-SCRAPER/CAREER-TRANSITION-JOB-SCRAPER/history/figures/skill_demand_trend.png`
+Skill demand over time (last 391 run(s)): `/home/runner/work/CAREER-TRANSITION-JOB-SCRAPER/CAREER-TRANSITION-JOB-SCRAPER/history/figures/skill_demand_trend.png`

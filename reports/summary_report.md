@@ -2,37 +2,55 @@
 
 
 
-_Generated: 2026-12-07T05:47:40_
+_Generated: 2026-12-07T18:12:02_
 
-_Based on 397 accumulated run(s)_
+_Based on 398 accumulated run(s)_
 
 
 
 ## Top Skills Across All Postings
 
-| skill         |   count |   percent_of_postings |
-|:--------------|--------:|----------------------:|
-| azure         |       4 |                    80 |
-| communication |       4 |                    80 |
-| leadership    |       4 |                    80 |
-| llm           |       4 |                    80 |
-| aws           |       3 |                    60 |
-| collaboration |       3 |                    60 |
-| docker        |       3 |                    60 |
-| gcp           |       3 |                    60 |
-| kubernetes    |       3 |                    60 |
-| python        |       2 |                    40 |
-| ci/cd         |       1 |                    20 |
-| java          |       1 |                    20 |
-| javascript    |       1 |                    20 |
-| regression    |       1 |                    20 |
-| etl           |       1 |                    20 |
-| generative ai |       1 |                    20 |
-| sql           |       1 |                    20 |
+| skill            |   count |   percent_of_postings |
+|:-----------------|--------:|----------------------:|
+| communication    |       6 |                  85.7 |
+| aws              |       5 |                  71.4 |
+| azure            |       5 |                  71.4 |
+| collaboration    |       5 |                  71.4 |
+| llm              |       5 |                  71.4 |
+| gcp              |       4 |                  57.1 |
+| kubernetes       |       4 |                  57.1 |
+| leadership       |       4 |                  57.1 |
+| python           |       3 |                  42.9 |
+| docker           |       3 |                  42.9 |
+| ci/cd            |       2 |                  28.6 |
+| regression       |       2 |                  28.6 |
+| sql              |       2 |                  28.6 |
+| google cloud     |       1 |                  14.3 |
+| machine learning |       1 |                  14.3 |
+| nlp              |       1 |                  14.3 |
+| numpy            |       1 |                  14.3 |
+| pandas           |       1 |                  14.3 |
+| pytorch          |       1 |                  14.3 |
+| scikit-learn     |       1 |                  14.3 |
 
 
 
 ## Top Skills by Role
+
+### Data Scientist, Equity Research
+
+| skill            |   count |   percent_of_postings |
+|:-----------------|--------:|----------------------:|
+| aws              |       1 |                   100 |
+| collaboration    |       1 |                   100 |
+| communication    |       1 |                   100 |
+| machine learning |       1 |                   100 |
+| nlp              |       1 |                   100 |
+| numpy            |       1 |                   100 |
+| pandas           |       1 |                   100 |
+| python           |       1 |                   100 |
+| pytorch          |       1 |                   100 |
+| regression       |       1 |                   100 |
 
 ### QA Lead, AI Quality Engineering
 
@@ -56,6 +74,20 @@ _Based on 397 accumulated run(s)_
 | generative ai |       1 |                   100 |
 | python        |       1 |                   100 |
 | sql           |       1 |                   100 |
+
+### Senior Security Engineer AI and Cloud
+
+| skill         |   count |   percent_of_postings |
+|:--------------|--------:|----------------------:|
+| aws           |       1 |                   100 |
+| azure         |       1 |                   100 |
+| ci/cd         |       1 |                   100 |
+| collaboration |       1 |                   100 |
+| communication |       1 |                   100 |
+| gcp           |       1 |                   100 |
+| google cloud  |       1 |                   100 |
+| kubernetes    |       1 |                   100 |
+| llm           |       1 |                   100 |
 
 ### Staff AI Engineer - Grafana AI/ML | Germany | Remote
 
@@ -103,25 +135,28 @@ _Based on 397 accumulated run(s)_
 
 ## Skill Gap Analysis
 
-| skill         |   count |   percent_of_postings | already_have   |
-|:--------------|--------:|----------------------:|:---------------|
-| azure         |       4 |                    80 | False          |
-| communication |       4 |                    80 | False          |
-| leadership    |       4 |                    80 | False          |
-| llm           |       4 |                    80 | False          |
-| aws           |       3 |                    60 | False          |
-| collaboration |       3 |                    60 | False          |
-| docker        |       3 |                    60 | False          |
-| gcp           |       3 |                    60 | False          |
-| kubernetes    |       3 |                    60 | False          |
-| python        |       2 |                    40 | False          |
-| ci/cd         |       1 |                    20 | False          |
-| java          |       1 |                    20 | False          |
-| javascript    |       1 |                    20 | False          |
-| regression    |       1 |                    20 | False          |
-| etl           |       1 |                    20 | False          |
-| generative ai |       1 |                    20 | False          |
-| sql           |       1 |                    20 | False          |
+| skill            |   count |   percent_of_postings | already_have   |
+|:-----------------|--------:|----------------------:|:---------------|
+| communication    |       6 |                  85.7 | False          |
+| aws              |       5 |                  71.4 | False          |
+| azure            |       5 |                  71.4 | False          |
+| collaboration    |       5 |                  71.4 | False          |
+| llm              |       5 |                  71.4 | False          |
+| gcp              |       4 |                  57.1 | False          |
+| kubernetes       |       4 |                  57.1 | False          |
+| leadership       |       4 |                  57.1 | False          |
+| python           |       3 |                  42.9 | False          |
+| docker           |       3 |                  42.9 | False          |
+| ci/cd            |       2 |                  28.6 | False          |
+| regression       |       2 |                  28.6 | False          |
+| sql              |       2 |                  28.6 | False          |
+| google cloud     |       1 |                  14.3 | False          |
+| machine learning |       1 |                  14.3 | False          |
+| nlp              |       1 |                  14.3 | False          |
+| numpy            |       1 |                  14.3 | False          |
+| pandas           |       1 |                  14.3 | False          |
+| pytorch          |       1 |                  14.3 | False          |
+| scikit-learn     |       1 |                  14.3 | False          |
 
 
 
@@ -129,19 +164,19 @@ _Based on 397 accumulated run(s)_
 
 |   priority | skill         |   demand_percent | category              | suggested_resource                                                              |
 |-----------:|:--------------|-----------------:|:----------------------|:--------------------------------------------------------------------------------|
-|          1 | azure         |               80 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          2 | communication |               80 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          3 | leadership    |               80 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          4 | llm           |               80 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
-|          5 | aws           |               60 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          6 | collaboration |               60 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
-|          7 | docker        |               60 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
-|          8 | gcp           |               60 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          9 | kubernetes    |               60 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
-|         10 | python        |               40 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
+|          1 | communication |             85.7 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          2 | aws           |             71.4 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          3 | azure         |             71.4 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          4 | collaboration |             71.4 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          5 | llm           |             71.4 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|          6 | gcp           |             57.1 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          7 | kubernetes    |             57.1 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
+|          8 | leadership    |             57.1 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          9 | python        |             42.9 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
+|         10 | docker        |             42.9 | data_engineering      | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
 
 
 
 ## Historical Trend
 
-Skill demand over time (last 397 run(s)): `/home/runner/work/CAREER-TRANSITION-JOB-SCRAPER/CAREER-TRANSITION-JOB-SCRAPER/history/figures/skill_demand_trend.png`
+Skill demand over time (last 398 run(s)): `/home/runner/work/CAREER-TRANSITION-JOB-SCRAPER/CAREER-TRANSITION-JOB-SCRAPER/history/figures/skill_demand_trend.png`

@@ -4860,3 +4860,20 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-12-06T23:50:10,"ai, data scientist, data science",etl,1,33.3,3
 2026-12-06T23:50:10,"ai, data scientist, data science",generative ai,1,33.3,3
 2026-12-06T23:50:10,"ai, data scientist, data science",sql,1,33.3,3
+2026-12-07T05:47:39,"ai, data scientist, data science",azure,4,80.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",communication,4,80.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",leadership,4,80.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",llm,4,80.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",aws,3,60.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",collaboration,3,60.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",docker,3,60.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",gcp,3,60.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",kubernetes,3,60.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",python,2,40.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",ci/cd,1,20.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",java,1,20.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",javascript,1,20.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",regression,1,20.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",etl,1,20.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",generative ai,1,20.0,5
+2026-12-07T05:47:39,"ai, data scientist, data science",sql,1,20.0,5

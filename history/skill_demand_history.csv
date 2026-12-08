@@ -4897,3 +4897,23 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-12-07T18:12:01,"ai, data scientist, data science",pandas,1,14.3,7
 2026-12-07T18:12:01,"ai, data scientist, data science",pytorch,1,14.3,7
 2026-12-07T18:12:01,"ai, data scientist, data science",scikit-learn,1,14.3,7
+2026-12-08T09:28:47,"ai, data scientist, data science",collaboration,7,87.5,8
+2026-12-08T09:28:47,"ai, data scientist, data science",communication,7,87.5,8
+2026-12-08T09:28:47,"ai, data scientist, data science",aws,6,75.0,8
+2026-12-08T09:28:47,"ai, data scientist, data science",azure,6,75.0,8
+2026-12-08T09:28:47,"ai, data scientist, data science",llm,6,75.0,8
+2026-12-08T09:28:47,"ai, data scientist, data science",gcp,5,62.5,8
+2026-12-08T09:28:47,"ai, data scientist, data science",kubernetes,5,62.5,8
+2026-12-08T09:28:47,"ai, data scientist, data science",leadership,5,62.5,8
+2026-12-08T09:28:47,"ai, data scientist, data science",docker,4,50.0,8
+2026-12-08T09:28:47,"ai, data scientist, data science",machine learning,2,25.0,8
+2026-12-08T09:28:47,"ai, data scientist, data science",ci/cd,2,25.0,8
+2026-12-08T09:28:47,"ai, data scientist, data science",python,2,25.0,8
+2026-12-08T09:28:47,"ai, data scientist, data science",regression,2,25.0,8
+2026-12-08T09:28:47,"ai, data scientist, data science",a/b testing,1,12.5,8
+2026-12-08T09:28:47,"ai, data scientist, data science",agile,1,12.5,8
+2026-12-08T09:28:47,"ai, data scientist, data science",scrum,1,12.5,8
+2026-12-08T09:28:47,"ai, data scientist, data science",google cloud,1,12.5,8
+2026-12-08T09:28:47,"ai, data scientist, data science",nlp,1,12.5,8
+2026-12-08T09:28:47,"ai, data scientist, data science",numpy,1,12.5,8
+2026-12-08T09:28:47,"ai, data scientist, data science",pandas,1,12.5,8

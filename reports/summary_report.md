@@ -2,36 +2,36 @@
 
 
 
-_Generated: 2026-12-08T22:57:31_
+_Generated: 2026-12-09T09:07:12_
 
-_Based on 400 accumulated run(s)_
+_Based on 401 accumulated run(s)_
 
 
 
 ## Top Skills Across All Postings
 
-| skill            |   count |   percent_of_postings |
-|:-----------------|--------:|----------------------:|
-| communication    |       8 |                  88.9 |
-| collaboration    |       7 |                  77.8 |
-| leadership       |       6 |                  66.7 |
-| aws              |       6 |                  66.7 |
-| azure            |       6 |                  66.7 |
-| llm              |       6 |                  66.7 |
-| gcp              |       5 |                  55.6 |
-| kubernetes       |       5 |                  55.6 |
-| docker           |       4 |                  44.4 |
-| machine learning |       2 |                  22.2 |
-| ci/cd            |       2 |                  22.2 |
-| python           |       2 |                  22.2 |
-| regression       |       2 |                  22.2 |
-| snowflake        |       1 |                  11.1 |
-| a/b testing      |       1 |                  11.1 |
-| agile            |       1 |                  11.1 |
-| scrum            |       1 |                  11.1 |
-| google cloud     |       1 |                  11.1 |
-| nlp              |       1 |                  11.1 |
-| numpy            |       1 |                  11.1 |
+| skill                  |   count |   percent_of_postings |
+|:-----------------------|--------:|----------------------:|
+| communication          |      10 |                  90.9 |
+| collaboration          |       9 |                  81.8 |
+| leadership             |       8 |                  72.7 |
+| azure                  |       7 |                  63.6 |
+| aws                    |       6 |                  54.5 |
+| llm                    |       6 |                  54.5 |
+| gcp                    |       5 |                  45.5 |
+| kubernetes             |       5 |                  45.5 |
+| docker                 |       4 |                  36.4 |
+| agile                  |       3 |                  27.3 |
+| project management     |       2 |                  18.2 |
+| scrum                  |       2 |                  18.2 |
+| machine learning       |       2 |                  18.2 |
+| ci/cd                  |       2 |                  18.2 |
+| python                 |       2 |                  18.2 |
+| regression             |       2 |                  18.2 |
+| excel                  |       1 |                   9.1 |
+| power bi               |       1 |                   9.1 |
+| stakeholder management |       1 |                   9.1 |
+| snowflake              |       1 |                   9.1 |
 
 
 
@@ -72,6 +72,31 @@ _Based on 400 accumulated run(s)_
 | llm        |       1 |                   100 |
 | python     |       1 |                   100 |
 | regression |       1 |                   100 |
+
+### Senior Program Manager, Enterprise Technology & AI
+
+| skill              |   count |   percent_of_postings |
+|:-------------------|--------:|----------------------:|
+| agile              |       1 |                   100 |
+| collaboration      |       1 |                   100 |
+| communication      |       1 |                   100 |
+| leadership         |       1 |                   100 |
+| project management |       1 |                   100 |
+| scrum              |       1 |                   100 |
+
+### Senior Project Manager, Automation & AI Transformation
+
+| skill                  |   count |   percent_of_postings |
+|:-----------------------|--------:|----------------------:|
+| agile                  |       1 |                   100 |
+| azure                  |       1 |                   100 |
+| collaboration          |       1 |                   100 |
+| communication          |       1 |                   100 |
+| excel                  |       1 |                   100 |
+| leadership             |       1 |                   100 |
+| power bi               |       1 |                   100 |
+| project management     |       1 |                   100 |
+| stakeholder management |       1 |                   100 |
 
 ### Senior Security Engineer AI and Cloud
 
@@ -158,48 +183,48 @@ _Based on 400 accumulated run(s)_
 
 ## Skill Gap Analysis
 
-| skill            |   count |   percent_of_postings | already_have   |
-|:-----------------|--------:|----------------------:|:---------------|
-| communication    |       8 |                  88.9 | False          |
-| collaboration    |       7 |                  77.8 | False          |
-| leadership       |       6 |                  66.7 | False          |
-| aws              |       6 |                  66.7 | False          |
-| azure            |       6 |                  66.7 | False          |
-| llm              |       6 |                  66.7 | False          |
-| gcp              |       5 |                  55.6 | False          |
-| kubernetes       |       5 |                  55.6 | False          |
-| docker           |       4 |                  44.4 | False          |
-| machine learning |       2 |                  22.2 | False          |
-| ci/cd            |       2 |                  22.2 | False          |
-| python           |       2 |                  22.2 | False          |
-| regression       |       2 |                  22.2 | False          |
-| snowflake        |       1 |                  11.1 | False          |
-| a/b testing      |       1 |                  11.1 | False          |
-| agile            |       1 |                  11.1 | False          |
-| scrum            |       1 |                  11.1 | False          |
-| google cloud     |       1 |                  11.1 | False          |
-| nlp              |       1 |                  11.1 | False          |
-| numpy            |       1 |                  11.1 | False          |
+| skill                  |   count |   percent_of_postings | already_have   |
+|:-----------------------|--------:|----------------------:|:---------------|
+| communication          |      10 |                  90.9 | False          |
+| collaboration          |       9 |                  81.8 | False          |
+| leadership             |       8 |                  72.7 | False          |
+| azure                  |       7 |                  63.6 | False          |
+| aws                    |       6 |                  54.5 | False          |
+| llm                    |       6 |                  54.5 | False          |
+| gcp                    |       5 |                  45.5 | False          |
+| kubernetes             |       5 |                  45.5 | False          |
+| docker                 |       4 |                  36.4 | False          |
+| agile                  |       3 |                  27.3 | False          |
+| project management     |       2 |                  18.2 | False          |
+| scrum                  |       2 |                  18.2 | False          |
+| machine learning       |       2 |                  18.2 | False          |
+| ci/cd                  |       2 |                  18.2 | False          |
+| python                 |       2 |                  18.2 | False          |
+| regression             |       2 |                  18.2 | False          |
+| excel                  |       1 |                   9.1 | False          |
+| power bi               |       1 |                   9.1 | False          |
+| stakeholder management |       1 |                   9.1 | False          |
+| snowflake              |       1 |                   9.1 | False          |
 
 
 
 ## Suggested Learning Roadmap
 
-|   priority | skill            |   demand_percent | category         | suggested_resource                                                              |
-|-----------:|:-----------------|-----------------:|:-----------------|:--------------------------------------------------------------------------------|
-|          1 | communication    |             88.9 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          2 | collaboration    |             77.8 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          3 | leadership       |             66.7 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          4 | aws              |             66.7 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          5 | azure            |             66.7 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          6 | llm              |             66.7 | ml_ai            | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
-|          7 | gcp              |             55.6 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          8 | kubernetes       |             55.6 | data_engineering | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
-|          9 | docker           |             44.4 | data_engineering | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
-|         10 | machine learning |             22.2 | ml_ai            | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|   priority | skill         |   demand_percent | category         | suggested_resource                                                              |
+|-----------:|:--------------|-----------------:|:-----------------|:--------------------------------------------------------------------------------|
+|          1 | communication |             90.9 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
+|          2 | collaboration |             81.8 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
+|          3 | leadership    |             72.7 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
+|          4 | azure         |             63.6 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          5 | aws           |             54.5 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          6 | llm           |             54.5 | ml_ai            | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|          7 | gcp           |             45.5 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          8 | kubernetes    |             45.5 | data_engineering | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
+|          9 | docker        |             36.4 | data_engineering | Build an end-to-end pipeline project using the tool in a sandbox environment.   |
+|         10 | agile         |             27.3 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
 
 
 
 ## Historical Trend
 
-Skill demand over time (last 400 run(s)): `/home/runner/work/CAREER-TRANSITION-JOB-SCRAPER/CAREER-TRANSITION-JOB-SCRAPER/history/figures/skill_demand_trend.png`
+Skill demand over time (last 401 run(s)): `/home/runner/work/CAREER-TRANSITION-JOB-SCRAPER/CAREER-TRANSITION-JOB-SCRAPER/history/figures/skill_demand_trend.png`

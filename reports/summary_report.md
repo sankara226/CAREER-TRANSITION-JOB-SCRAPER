@@ -2,9 +2,9 @@
 
 
 
-_Generated: 2026-12-10T02:10:49_
+_Generated: 2026-12-10T21:50:31_
 
-_Based on 402 accumulated run(s)_
+_Based on 403 accumulated run(s)_
 
 
 
@@ -12,26 +12,26 @@ _Based on 402 accumulated run(s)_
 
 | skill                  |   count |   percent_of_postings |
 |:-----------------------|--------:|----------------------:|
-| communication          |       6 |                 100   |
-| collaboration          |       5 |                  83.3 |
-| agile                  |       3 |                  50   |
-| leadership             |       3 |                  50   |
-| azure                  |       2 |                  33.3 |
-| project management     |       2 |                  33.3 |
-| scrum                  |       2 |                  33.3 |
-| machine learning       |       2 |                  33.3 |
-| aws                    |       2 |                  33.3 |
-| excel                  |       1 |                  16.7 |
-| power bi               |       1 |                  16.7 |
-| stakeholder management |       1 |                  16.7 |
-| snowflake              |       1 |                  16.7 |
-| a/b testing            |       1 |                  16.7 |
-| ci/cd                  |       1 |                  16.7 |
-| gcp                    |       1 |                  16.7 |
-| google cloud           |       1 |                  16.7 |
-| kubernetes             |       1 |                  16.7 |
-| llm                    |       1 |                  16.7 |
-| nlp                    |       1 |                  16.7 |
+| communication          |       7 |                 100   |
+| collaboration          |       5 |                  71.4 |
+| machine learning       |       3 |                  42.9 |
+| agile                  |       3 |                  42.9 |
+| leadership             |       3 |                  42.9 |
+| python                 |       2 |                  28.6 |
+| pytorch                |       2 |                  28.6 |
+| azure                  |       2 |                  28.6 |
+| project management     |       2 |                  28.6 |
+| scrum                  |       2 |                  28.6 |
+| aws                    |       2 |                  28.6 |
+| reinforcement learning |       1 |                  14.3 |
+| excel                  |       1 |                  14.3 |
+| power bi               |       1 |                  14.3 |
+| stakeholder management |       1 |                  14.3 |
+| snowflake              |       1 |                  14.3 |
+| a/b testing            |       1 |                  14.3 |
+| ci/cd                  |       1 |                  14.3 |
+| gcp                    |       1 |                  14.3 |
+| google cloud           |       1 |                  14.3 |
 
 
 
@@ -44,6 +44,16 @@ _Based on 402 accumulated run(s)_
 | communication |       1 |                   100 |
 | leadership    |       1 |                   100 |
 | snowflake     |       1 |                   100 |
+
+### AI Research Engineer (Multi-Modal Agents)
+
+| skill                  |   count |   percent_of_postings |
+|:-----------------------|--------:|----------------------:|
+| communication          |       1 |                   100 |
+| machine learning       |       1 |                   100 |
+| python                 |       1 |                   100 |
+| pytorch                |       1 |                   100 |
+| reinforcement learning |       1 |                   100 |
 
 ### Data Scientist, Equity Research
 
@@ -116,46 +126,46 @@ _Based on 402 accumulated run(s)_
 
 | skill                  |   count |   percent_of_postings | already_have   |
 |:-----------------------|--------:|----------------------:|:---------------|
-| communication          |       6 |                 100   | False          |
-| collaboration          |       5 |                  83.3 | False          |
-| agile                  |       3 |                  50   | False          |
-| leadership             |       3 |                  50   | False          |
-| azure                  |       2 |                  33.3 | False          |
-| project management     |       2 |                  33.3 | False          |
-| scrum                  |       2 |                  33.3 | False          |
-| machine learning       |       2 |                  33.3 | False          |
-| aws                    |       2 |                  33.3 | False          |
-| excel                  |       1 |                  16.7 | False          |
-| power bi               |       1 |                  16.7 | False          |
-| stakeholder management |       1 |                  16.7 | False          |
-| snowflake              |       1 |                  16.7 | False          |
-| a/b testing            |       1 |                  16.7 | False          |
-| ci/cd                  |       1 |                  16.7 | False          |
-| gcp                    |       1 |                  16.7 | False          |
-| google cloud           |       1 |                  16.7 | False          |
-| kubernetes             |       1 |                  16.7 | False          |
-| llm                    |       1 |                  16.7 | False          |
-| nlp                    |       1 |                  16.7 | False          |
+| communication          |       7 |                 100   | False          |
+| collaboration          |       5 |                  71.4 | False          |
+| machine learning       |       3 |                  42.9 | False          |
+| agile                  |       3 |                  42.9 | False          |
+| leadership             |       3 |                  42.9 | False          |
+| python                 |       2 |                  28.6 | False          |
+| pytorch                |       2 |                  28.6 | False          |
+| azure                  |       2 |                  28.6 | False          |
+| project management     |       2 |                  28.6 | False          |
+| scrum                  |       2 |                  28.6 | False          |
+| aws                    |       2 |                  28.6 | False          |
+| reinforcement learning |       1 |                  14.3 | False          |
+| excel                  |       1 |                  14.3 | False          |
+| power bi               |       1 |                  14.3 | False          |
+| stakeholder management |       1 |                  14.3 | False          |
+| snowflake              |       1 |                  14.3 | False          |
+| a/b testing            |       1 |                  14.3 | False          |
+| ci/cd                  |       1 |                  14.3 | False          |
+| gcp                    |       1 |                  14.3 | False          |
+| google cloud           |       1 |                  14.3 | False          |
 
 
 
 ## Suggested Learning Roadmap
 
-|   priority | skill              |   demand_percent | category         | suggested_resource                                                              |
-|-----------:|:-------------------|-----------------:|:-----------------|:--------------------------------------------------------------------------------|
-|          1 | communication      |            100   | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          2 | collaboration      |             83.3 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          3 | agile              |             50   | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          4 | leadership         |             50   | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          5 | azure              |             33.3 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|          6 | project management |             33.3 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          7 | scrum              |             33.3 | soft_skills      | Seek cross-functional project ownership and structured feedback loops.          |
-|          8 | machine learning   |             33.3 | ml_ai            | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
-|          9 | aws                |             33.3 | cloud_platforms  | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
-|         10 | excel              |             16.7 | visualization_bi | Recreate dashboards from public datasets to build a portfolio.                  |
+|   priority | skill              |   demand_percent | category              | suggested_resource                                                              |
+|-----------:|:-------------------|-----------------:|:----------------------|:--------------------------------------------------------------------------------|
+|          1 | communication      |            100   | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          2 | collaboration      |             71.4 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          3 | machine learning   |             42.9 | ml_ai                 | Structured courses (e.g. DeepLearning.AI, fast.ai) + reproduce papers/projects. |
+|          4 | agile              |             42.9 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          5 | leadership         |             42.9 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|          6 | python             |             28.6 | programming_languages | Practice via project-based courses (e.g. official language docs + Exercism).    |
+|          7 | pytorch            |             28.6 | data_libraries        | Hands-on notebooks (Kaggle Learn, library official tutorials).                  |
+|          8 | azure              |             28.6 | cloud_platforms       | Vendor free-tier + official certification learning paths (AWS/Azure/GCP).       |
+|          9 | project management |             28.6 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
+|         10 | scrum              |             28.6 | soft_skills           | Seek cross-functional project ownership and structured feedback loops.          |
 
 
 
 ## Historical Trend
 
-Skill demand over time (last 402 run(s)): `/home/runner/work/CAREER-TRANSITION-JOB-SCRAPER/CAREER-TRANSITION-JOB-SCRAPER/history/figures/skill_demand_trend.png`
+Skill demand over time (last 403 run(s)): `/home/runner/work/CAREER-TRANSITION-JOB-SCRAPER/CAREER-TRANSITION-JOB-SCRAPER/history/figures/skill_demand_trend.png`

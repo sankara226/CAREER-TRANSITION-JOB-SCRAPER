@@ -5086,3 +5086,16 @@ run_timestamp,query,skill,count,percent_of_postings,posting_count
 2026-12-16T05:30:04,"ai, data scientist, data science",snowflake,1,25.0,4
 2026-12-16T05:30:04,"ai, data scientist, data science",aws,1,25.0,4
 2026-12-16T05:30:04,"ai, data scientist, data science",leadership,1,25.0,4
+2026-12-16T16:37:23,"ai, data scientist, data science",llm,4,80.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",python,3,60.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",sql,3,60.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",communication,2,40.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",docker,1,20.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",gcp,1,20.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",kubernetes,1,20.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",collaboration,1,20.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",javascript,1,20.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",problem solving,1,20.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",snowflake,1,20.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",aws,1,20.0,5
+2026-12-16T16:37:23,"ai, data scientist, data science",leadership,1,20.0,5
